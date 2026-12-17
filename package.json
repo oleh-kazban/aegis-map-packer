@@ -1,0 +1,32 @@
+{
+  "name": "aegis-map-packer",
+  "version": "0.1.0",
+  "description": "Standalone CLI tool to build Aegis-compatible DayZ Map Pack (.zip) archives from a local DayZ + DayZ Tools installation or custom map PNG images.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oleh-kazban/aegis-map-packer.git"
+  },
+  "homepage": "https://github.com/oleh-kazban/aegis-map-packer#readme",
+  "bugs": {
+    "url": "https://github.com/oleh-kazban/aegis-map-packer/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "aegis-map-packer": "./bin/aegis-map-packer.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/aegis-map-packer.mjs",
+    "build:exe": "node ./scripts/build-exe.mjs"
+  },
+  "dependencies": {
+    "archiver": "7.0.1",
+    "sharp": "0.34.5"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
