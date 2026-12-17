@@ -206,4 +206,4 @@ On first run on a target machine, the embedded native `sharp` binaries are cache
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+This project is licensed under the [Aegis Non-Commercial License](LICENSE) — free for personal and non-commercial use; commercial use, resale, and paid hosting require prior written permission.
